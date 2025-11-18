@@ -26,7 +26,12 @@ Console.WriteLine("---------------------------------");
 ResourceGatheringExample();
 Console.WriteLine();
 
-Console.WriteLine("=== All examples completed ===");
+// Example 5: Complete Survival Game Example
+Console.WriteLine("\n" + new string('=', 70));
+HTNLib.Example.CompleteExample.Run();
+Console.WriteLine(new string('=', 70));
+
+Console.WriteLine("\n=== All examples completed ===");
 
 static void SimpleTaskExample()
 {
